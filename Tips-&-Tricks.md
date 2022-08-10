@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-## ### ## **Device Restart Routine using API**:
+## Device Restart Routine using API
 
 You can restart the device using the following two comands:
 
