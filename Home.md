@@ -1,3 +1,4 @@
 Welcome to the ioBroker.wamo wiki!
 
-[[Tips & Tricks|Tips-&-Tricks]]
+Monitor your "SYR SafeTech connect" or your "POLYGONVATRO" leackage detection device
+
