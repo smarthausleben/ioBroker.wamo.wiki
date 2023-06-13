@@ -1,4 +1,6 @@
-#Editing Jam Protection release v0.3.0
+# Release related information
+
+## Editing Jam Protection release v0.3.0
 
 Since the Jam Protection release (Version 0.3.0) a scheduled move of the main valve was added and can be activated and scheduled in the adapter settings area (Tab: Tasks)
 
