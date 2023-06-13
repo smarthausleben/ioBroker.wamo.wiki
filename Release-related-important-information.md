@@ -1,6 +1,6 @@
 # Release
 
-## 0.3.0 Jam Protection release
+## 0.3.0 (Jam Protection release)
 
 Since the Jam Protection release (Version 0.3.0) a scheduled move of the main valve was added and can be activated and scheduled in the adapter settings area (Tab: Tasks)
 
@@ -11,3 +11,5 @@ The Jam Protection can be planed using a CRON schedule which will also be config
 During the Jam Protection activity, no regular states (Valve, Alarms etc.) will be updated in order to prevent false trigger you may have set on of those states.
 
 If the main valve is already in closed position, the Jam Protection activity will not be performed in order to prevent opening the main valve. If there is water consumption at start of Jam Protection the action will be delayed for 1 minute. After 10 faild attempts (water still flowing) Jam Protection will be aborted.
+
+## 0.x.0 (SafeFloor Connect release)
