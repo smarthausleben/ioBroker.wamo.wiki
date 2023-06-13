@@ -1,0 +1,9 @@
+Since the Jam Protection release (Version 0.3.0) a scheduled move of the main valve was added and can be activated and scheduled in the adapter settings area (Tab: Tasks)
+
+Be verry careful with this functionality because it will close and open the main valve in order to prevent it to get stuck in open position and therefore will not close in case of an leakage.
+
+The Jam Protection can be planed using a CRON schedule which will also be configured in the adapter settings Tasks tab. Be verry careful there as well, because if you schedule a jam protection for example every 1 Minute you are having big trouble because your main valve will close and open every minute!
+
+During the Jam Protection activity, no regular states (Valve, Alarms etc.) will be updated in order to prevent false trigger you may have set on of those states.
+
+If the main valve is already in closed position, the Jam Protection activity will not be performed in order to prevent opening the main valve. If there is water consumption at start of Jam Protection the action will be delayed for 1 minute. After 10 faild attempts (water still flowing) Jam Protection will be aborted.
