@@ -12,4 +12,4 @@ During the Jam Protection activity, no regular states (Valve, Alarms etc.) will 
 
 If the main valve is already in closed position, the Jam Protection activity will not be performed in order to prevent opening the main valve. If there is water consumption at start of Jam Protection the action will be delayed for 1 minute. After 10 faild attempts (water still flowing) Jam Protection will be aborted.
 
-## 0.x.0 (SafeFloor Connect release)
+## planed 0.4.0 (SafeFloor Connect release)
