@@ -1,3 +1,5 @@
+#Editing Jam Protection release v0.3.0
+
 Since the Jam Protection release (Version 0.3.0) a scheduled move of the main valve was added and can be activated and scheduled in the adapter settings area (Tab: Tasks)
 
 Be verry careful with this functionality because it will close and open the main valve in order to prevent it to get stuck in open position and therefore will not close in case of an leakage.
