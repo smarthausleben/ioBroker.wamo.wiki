@@ -12,6 +12,6 @@ During the Jam Protection activity, no regular states (Valve, Alarms etc.) will 
 
 If the main valve is already in closed position, the Jam Protection activity will not be performed in order to prevent opening the main valve. If there is water consumption at start of Jam Protection the action will be delayed for 1 minute. After 10 faild attempts (water still flowing) Jam Protection will be aborted.
 
-`If during the **Jam Protection** activity communication to the device gets lost or the WAMO adapter or ioBroker itself crashes or will be stopped, the main valve will stay in the last commanded position! This means if something gets wrong, the valve could be closed and needs to be opened by yourself using the related app or the button on the device itself.`
+`If during the Jam Protection activity communication to the device gets lost or the WAMO adapter or ioBroker itself crashes or will be stopped, the main valve will stay in the last commanded position! This means if something gets wrong, the valve could be closed and needs to be opened by yourself using the related app or the button on the device itself.`
 
 ## 0.4.0 `upcomming` (SafeFloor Connect release)
