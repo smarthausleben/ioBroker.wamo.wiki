@@ -20,6 +20,12 @@ If the main valve is already in closed position, the Jam Protection activity wil
 
 ## 0.4.0 (SafeFloor Connect pre release)
 
+Within the SafeFloor Connect release was, among other things, a new functionality for SafeFlore Connect devices implemented. Currently you can add up to 4 Devices. To read out this sensor with the current SafeFloor Sensor firmware (Version 2.21) please read the Disclaimer / Warning section below verry carefully.
+
+**Disclaimer / Warning**
+The SafeFloor Connect data read out functionality is not yet really useful implemented into the device firmware. Currently the floor sensors are going immediately into sleep mode after they woke up and have send their information’s to the SYR cloud. Therefore there is no way to catch the device during this period yet. So in order to read out this sensors using this ioBroker adapter you have to activate the option “Keep online” in the adapter settings tab “SAFEFLOOR UNITS” and wake up the device by pushing the button inside the unit once. But this means that the device is not going into sleep mode anymore and therefore the device battery’s will be drained really quick. At the moment the only viable solution is the use of an battery adapter. This adapters you can easily get from amazon. Link to the adapter I use you can find in the specific hardware section for this [project](https://smarthausleben.de/wasserwaechter/) on my website.
+
+**v0.4.0 CHANGES**
 * (smarthausleben) FIX: Profile parameter PV1 ... PV8 maximum value set to 9000 **_(Issue #24)_** `State objects PV1 ... PV8 need to be deleted first in order to be create correctly during adapter start`
 * ========================================================================
 * (smarthausleben) ADD: [SafeFloor Device] New **SafeFloor Units** Tab in adapter settings to manage up to 4 **_SafeFloor Connect_** devices
