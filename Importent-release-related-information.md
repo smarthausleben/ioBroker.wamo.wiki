@@ -1,5 +1,8 @@
 # Release 
 
+## 0.4.1 (CLRALA improvement)
+
+## 0.4.1 (SafeFloor Connect release)
 **v0.4.0 CHANGES**
 * (smarthausleben) FIX: Profile parameter PV1 ... PV8 maximum value set to 9000 **_(Issue #24)_** `State objects PV1 ... PV8 need to be deleted first in order to be create correctly during adapter start`
 * ========================================================================
